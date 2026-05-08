@@ -89,13 +89,7 @@ pip install -r requirements.txt
 
 ## Configure an LLM provider
 
-Copy the environment file:
-
-```bash
-cp .env.example .env
-```
-
-Then add one API key:
+Add one API key to the environment file:
 
 ```bash
 OPENAI_API_KEY=your_key_here
